@@ -11,7 +11,7 @@ app.use('/users', usersRouter);
 app.use('/auth', authRouter);
 
 
-const sequelize = new Sequelize('helloworld', 'root', 'root', {
+const sequelize = new Sequelize('task_manager', 'root', 'root', {
     host: 'localhost',
     dialect: 'mysql',
     port: 3306
